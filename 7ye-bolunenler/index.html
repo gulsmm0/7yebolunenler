@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>7'ye Bölünen Sayılar</title>
+</head>
+
+<body>
+
+    <h2>Sayı Giriniz</h2>
+
+    <form onsubmit="sayiEkle(); return false;">
+        <input type="number" id="sayiInput" required>
+        <button type="submit">Ekle</button>
+    </form>
+
+    <h3>Girilen Tüm Sayılar</h3>
+    <ul id="tumSayilar"></ul>
+
+    <h3>7'ye Tam Bölünen Sayılar</h3>
+    <ul id="yediyeBolunenler"></ul>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
